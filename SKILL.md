@@ -194,3 +194,10 @@ Four formats recur on TikTok: talking-pet mini story, pet-with-a-job series, fak
 
 ## One-shot "pour" gags, no stitching, and small-account ceilings (2026-11-28)
 Across ~24 own episodes of a two-shot AI pet series, the best average watch time (4.4s) and completion (17%) came from the simplest cause-and-effect gag: a rival drops a whole bowl of powder or liquid on the hero (granular and liquid effects survive image-to-video without artifacts, while chains like "ball rolls off, falls, hits head" often break). Worst case (2.0s, 2.5% completion): a clip where the first shot failed and only half its motion was stitched to the reaction shot. Rule: if shot A fails the script check, postpone or ship a shorter complete version rather than splicing a fragment. Also, a public A/B of five formats from another small account (2026-11-09) landed all five inside the same ~730–770 view first-test batch with viewers leaving at ~2 seconds, and a "comment 1 or 2" bait got zero comments on 744 views: at the two-second mark viewers decide "is this for me", so open with a concrete situation (who, doing what, what is wrong), not the finished result, and do not expect comment bait to work before you have an audience. Titles in the simple "Name vs everyday object" shape are easy to read and search (a real-cat example reached 3.3M plays, 2026-11-25).
+
+## Deadpan performance contrast (added 2026-12-02)
+- A pattern seen in fast-growing AI pet accounts: the animal performs something human with total seriousness (e.g. sings a full song, eyes closed, one unbroken shot, no captions). Reported reach: 1.7M–3.5M plays per post, with saves far higher than likes (atlascloud.ai, 2026-11-24).
+- Keep ONE audio track and swap only the subject across posts: fast replication without looking like a different account.
+- Prefer public-domain or traditional songs; avoid specific commercial recordings.
+- Per-clip checks: single shot, mouth/face fully visible, nothing covering the face; fall back to a one-pour gag if lip-sync warps.
+- Reposts that Failed and were retried tend to get a smaller first test pool; confirm status in the studio after every publish.

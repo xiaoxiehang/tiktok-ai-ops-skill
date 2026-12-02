@@ -201,3 +201,8 @@ Across ~24 own episodes of a two-shot AI pet series, the best average watch time
 - Prefer public-domain or traditional songs; avoid specific commercial recordings.
 - Per-clip checks: single shot, mouth/face fully visible, nothing covering the face; fall back to a one-pour gag if lip-sync warps.
 - Reposts that Failed and were retried tend to get a smaller first test pool; confirm status in the studio after every publish.
+
+## Map a live meme onto your persona's signature beat (added 2026-12-03)
+- Each week, scan trend trackers for memes whose *structure* matches something your character already does (e.g. "acts nonchalant after chaos" fits a deadpan stare-at-camera ending; "typing at a keyboard" fits a workplace character). Reuse the structure and caption idea, not the clip.
+- In animal niches, breakout posts are distinguished by shares per 1,000 views (one tracker reported ~30 for breakouts vs ~2.6 for ordinary posts; hooktrend.com, 2026-12-01): end on a relatable beat people want to send to a friend, not just a gag.
+- A singing/performance variant did not beat a plain one-pour gag on average watch time in our tests; keep the simplest structure as the default and use performance variants as occasional variety.

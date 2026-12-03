@@ -15,3 +15,4 @@
 - 2026-11-28: added one-shot pour gag / no-stitching rule, 2-second 'is this for me' opening, and small-account ceiling note
 - 2026-12-02: added deadpan performance contrast pattern, single-audio-swap-subject replication, retry-pool note
 - 2026-12-03: added map-live-meme-to-persona-beat, shares-per-1000 benchmark, performance-variant note
+- 2026-12-04: added trend daily-curve check, year-end recap format note, model-retirement credit re-plan

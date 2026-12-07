@@ -16,3 +16,4 @@
 - 2026-12-02: added deadpan performance contrast pattern, single-audio-swap-subject replication, retry-pool note
 - 2026-12-03: added map-live-meme-to-persona-beat, shares-per-1000 benchmark, performance-variant note
 - 2026-12-04: added trend daily-curve check, year-end recap format note, model-retirement credit re-plan
+- 2026-12-08: added revenge one-shot skeleton, format-benchmark note (12.9x median), exhausted-structure rule, sound-page test, posting-gap resilience

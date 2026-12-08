@@ -219,3 +219,7 @@ Across ~24 own episodes of a two-shot AI pet series, the best average watch time
 - When a one-gag structure has been used about six times and average watch time has stopped improving, treat it as exhausted and rotate to a different structure rather than a different set.
 - Publishing: when adding sound in the app, try one rising licensed sound at very low volume so the post can appear on that sound's page; track the "Sound" traffic share to see if it ever moves off ~0%.
 - Resilience: scheduled posting can silently stop (quota, tool outage). Check the post list every morning for gaps; on resume, post one video, not a backlog. Keep a "single-shot fallback" (still frame + zoom + sound) so a blocked video tool never creates a gap.
+
+## "Reveal box" format and sound-page tests (added 2026-12-09)
+- Strongest current AI-pet format: a plain, phone-footage-looking opening (a box falls, a hand opens it) followed by a cute AI reveal inside. Top examples reached tens of millions of plays and millions of shares within days; shares, not likes, are the signal. Borrow the structure (mundane real-looking start -> reveal -> optional "please keep us" caption), not the pictures or the exact gag.
+- Test result: tucking a trending sound under the video at the editor's minimum volume brought ~0% Sound traffic. Don't count on a sound page for a small account; the video's first-second retention decides distribution.

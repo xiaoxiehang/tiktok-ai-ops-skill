@@ -223,3 +223,11 @@ Across ~24 own episodes of a two-shot AI pet series, the best average watch time
 ## "Reveal box" format and sound-page tests (added 2026-12-09)
 - Strongest current AI-pet format: a plain, phone-footage-looking opening (a box falls, a hand opens it) followed by a cute AI reveal inside. Top examples reached tens of millions of plays and millions of shares within days; shares, not likes, are the signal. Borrow the structure (mundane real-looking start -> reveal -> optional "please keep us" caption), not the pictures or the exact gag.
 - Test result: tucking a trending sound under the video at the editor's minimum volume brought ~0% Sound traffic. Don't count on a sound page for a small account; the video's first-second retention decides distribution.
+
+## When a "workplace gag" series plateaus: inner-monologue caption + one short shot (added 2026-12-10)
+- Review gate: after ~30 episodes, if views never rise above the new-account first-batch pool and followers are ~flat, change the structure (not the character). Several AI-pet creators report the same fatigue with "pet has a job" day-in-the-life gags (one reported likes falling 4x in a day); the recovery pattern is strong persona + serialized plot + a twist, and agencies track 2-second drop-off and 5-second completion as the working metrics.
+- A common breakout hook in AI pet clips is an anthropomorphic one-liner (the pet "says" something unexpected). Without lip-sync, put it as first-person on-screen text in the first second ("Me: I would never touch the tree." ... "The tree did it.").
+- Test shorter: one 4-5 second single shot, one cause-and-effect action, no stitching, pet looks at camera at both start and end. Track 5-second completion against your previous 8-10 second cuts.
+- Don't rely on one format: rotate monologue single shot / reveal box / reaction stare. Format libraries flag "pet doing human things" as fading while "pet's face at the lens, no words" stays proven.
+- Retry-published posts (after a "Failed to publish") tend to get a tiny or zero first pool; observe, don't delete and repost.
+- Platform note (official, 2026-12-04): TikTok's public AI checker only detects content made with TikTok's own AI tools (C2PA + invisible watermark); keep labeling externally generated AI content yourself.

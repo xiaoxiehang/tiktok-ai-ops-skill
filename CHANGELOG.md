@@ -18,3 +18,4 @@
 - 2026-12-04: added trend daily-curve check, year-end recap format note, model-retirement credit re-plan
 - 2026-12-08: added revenge one-shot skeleton, format-benchmark note (12.9x median), exhausted-structure rule, sound-page test, posting-gap resilience
 - 2026-12-09: added reveal-box format and sound-page test result
+- 2026-12-10: added 30-episode review gate, inner-monologue caption + single short shot test, retry-pool note, AI-checker scope note

@@ -233,3 +233,6 @@ Across ~24 own episodes of a two-shot AI pet series, the best average watch time
 - Don't rely on one format: rotate monologue single shot / reveal box / reaction stare. Format libraries flag "pet doing human things" as fading while "pet's face at the lens, no words" stays proven.
 - Retry-published posts (after a "Failed to publish") tend to get a tiny or zero first pool; observe, don't delete and repost.
 - Platform note (official, 2026-12-04): TikTok's public AI checker only detects content made with TikTok's own AI tools (C2PA + invisible watermark); keep labeling externally generated AI content yourself.
+
+## Series-name header and follow conversion (added 2026-12-13)
+When views arrive but followers do not, the problem is the "reason to follow", not the hook alone. Third-party aggregate (tryvolume, 2026-12-12, correlational): putting a series name on the first frame as a title ("[SERIES NAME]: [one specific line]", numbered episodes) worked for 9 accounts at a typical ~8x their usual views. Practical rules: show the series name + episode number in the first frame, pin the 3 best/first episodes, write the bio as a one-line promise with cadence, and end with a specific ask that points to the next episode. Treat these as tests, not proven results; judge them by new followers per video, not views.

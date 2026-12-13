@@ -79,6 +79,7 @@ mid-way confuses both the algorithm and viewers. Keep 1-2 ranked backup directio
 - First caption sentence states the topic and contains the words people search (search traffic is real
   even for small accounts). Case: a small account's best-performing post got ~60% of its views from search
   by naming that week's trending search phrase, while recommendation-fed posts plateaued near 100 views.
+  Second case (2026-12): an episode named with a plain "animal + object" noun phrase got 38% of its views from search with matching queries, and was the only one of five consecutive episodes to pass 100 views. TikTok's own 2027 trend report (newsroom, 2026-12-10) names recurring characters and series as the main reason viewers come back.
   Post seasonal-moment content 1-3 days early, not on the day.
 - End with one question that invites comments ("What should he try next?"), then use the comments as the
   next episode's idea and say so in replies.

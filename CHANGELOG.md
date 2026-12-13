@@ -21,3 +21,4 @@
 - 2026-12-10: added 30-episode review gate, inner-monologue caption + single short shot test, retry-pool note, AI-checker scope note
 - 2026-12-12: added short-ask (CTA) benchmark and series-number rule
 - 2026-12-13: added series-name first-frame header and follow-conversion checklist
+- 2026-12-14: added noun-phrase search naming case and official recurring-character note

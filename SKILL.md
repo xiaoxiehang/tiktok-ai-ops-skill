@@ -237,3 +237,8 @@ Across ~24 own episodes of a two-shot AI pet series, the best average watch time
 
 ## Series-name header and follow conversion (added 2026-12-13)
 When views arrive but followers do not, the problem is the "reason to follow", not the hook alone. Third-party aggregate (tryvolume, 2026-12-12, correlational): putting a series name on the first frame as a title ("[SERIES NAME]: [one specific line]", numbered episodes) worked for 9 accounts at a typical ~8x their usual views. Practical rules: show the series name + episode number in the first frame, pin the 3 best/first episodes, write the bio as a one-line promise with cadence, and end with a specific ask that points to the next episode. Treat these as tests, not proven results; judge them by new followers per video, not views.
+
+## Shorter beats longer; story shape (added 2026-12-15)
+- In a small-account series, retention fell as clips got longer: a ~5 s single shot completed at ~17%, while 9–10 s three-shot cuts completed at 1–10%. Keep clips to 6–7 s and put the payoff inside that window.
+- Pet "mini-story" posts (a small problem shown in the first second → one change → payoff, one line of on-screen text) averaged about 5.5× an account's usual views vs about 3.8× for plain cute clips (Blossom, 2026-12-09; correlation, not causation).
+- Reframing an everyday habit as an emotion ("he says it's love") is a repeating weekly format in pet niches; copy the structure, not the clip.

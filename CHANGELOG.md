@@ -22,3 +22,4 @@
 - 2026-12-12: added short-ask (CTA) benchmark and series-number rule
 - 2026-12-13: added series-name first-frame header and follow-conversion checklist
 - 2026-12-14: added noun-phrase search naming case and official recurring-character note
+- 2026-12-15: added clip-length vs completion note and mini-story structure

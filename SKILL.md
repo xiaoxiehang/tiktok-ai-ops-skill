@@ -242,3 +242,8 @@ When views arrive but followers do not, the problem is the "reason to follow", n
 - In a small-account series, retention fell as clips got longer: a ~5 s single shot completed at ~17%, while 9–10 s three-shot cuts completed at 1–10%. Keep clips to 6–7 s and put the payoff inside that window.
 - Pet "mini-story" posts (a small problem shown in the first second → one change → payoff, one line of on-screen text) averaged about 5.5× an account's usual views vs about 3.8× for plain cute clips (Blossom, 2026-12-09; correlation, not causation).
 - Reframing an everyday habit as an emotion ("he says it's love") is a repeating weekly format in pet niches; copy the structure, not the clip.
+
+## Give the gag an audible punchline (added 2026-12-17)
+- When a small account's "cute habit + stare at camera" clips plateau at tens of views, the missing piece is usually an audible punchline, not length. Breakout pet clips in the current wave (e.g. a pet tipped $100 for a pizza delivery, ~2.6M views) are anchored on a line of dialogue or a distinct sound, a human-world situation, and a stunned stare at the end.
+- Don't copy someone else's sound or template. Borrow only the structure: one consequence-bearing action (knock-off, steal, caught-in-the-act) → a crisp sound → 1–2 s of silence → the stare. Pure "cute habit" clips (kneading, napping) have no consequence and lose to consequence clips.
+- Use caption dialogue ("Me: … / Cat: …") instead of a soft music bed that every clip shares.

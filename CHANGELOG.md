@@ -23,3 +23,4 @@
 - 2026-12-13: added series-name first-frame header and follow-conversion checklist
 - 2026-12-14: added noun-phrase search naming case and official recurring-character note
 - 2026-12-15: added clip-length vs completion note and mini-story structure
+- 2026-12-17: added audible-punchline note (consequence action + crisp sound + silence + stare)

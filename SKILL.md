@@ -247,3 +247,8 @@ When views arrive but followers do not, the problem is the "reason to follow", n
 - When a small account's "cute habit + stare at camera" clips plateau at tens of views, the missing piece is usually an audible punchline, not length. Breakout pet clips in the current wave (e.g. a pet tipped $100 for a pizza delivery, ~2.6M views) are anchored on a line of dialogue or a distinct sound, a human-world situation, and a stunned stare at the end.
 - Don't copy someone else's sound or template. Borrow only the structure: one consequence-bearing action (knock-off, steal, caught-in-the-act) → a crisp sound → 1–2 s of silence → the stare. Pure "cute habit" clips (kneading, napping) have no consequence and lose to consequence clips.
 - Use caption dialogue ("Me: … / Cat: …") instead of a soft music bed that every clip shares.
+
+## Consequence beats pure cuteness; wordless "eye acting" (added 2026-12-18)
+- In small-account A/B on short pet clips, an action with a visible consequence plus one audible beat and a caught-in-the-act stare (about 90 views, ~3.2 s average watch, ~10% completion) beat a purely cute habit with no consequence (about 30 views, ~1.2 s, 0%). Drop "cute habit" topics; keep "act -> consequence -> sound -> silence -> stare".
+- Wordless face-acting formats (conveying 2-3 messages using only looks) are among the fastest-growing US formats this week (aggregator trackers, 2026-12-17). Original take for pets: pair 2-3 distinct real expressions with "Me: ... / Pet's eyes: ..." dialogue captions, under 6 s, with your own audio rather than a borrowed sound.
+- Large animal accounts show falling engagement on newer posts (tracker data, 2026-12-14): repetition fatigue is real, so vary the premise, not only the scene.

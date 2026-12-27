@@ -260,3 +260,7 @@ When views arrive but followers do not, the problem is the "reason to follow", n
 - Reliability check on your own data: when a formula (eye contact + consequence action + crisp sound + silence, ≤6 s) keeps average watch time above ~3 s across several clips but reach stays flat, the bottleneck is the first-batch audience pool, not the content; change the topic hook (trend/search noun) rather than the formula.
 
 Small-account pet breakouts (aggregator weekly pets chart, 2026-12-24, correlational): several accounts under ~25K followers reached 8–25M views with a 12–15s real-looking pet clip plus a one-line caption written as a human situation or inner voice ("The way she looks him up and down", "Who is eating from my bowl?!"), not a description of the action. Rule: caption = the situation in human words; put the searchable action phrase after it. In our own A/B-style sequence, a statement ending beat a question ending on average watch time (4.2s vs 2.9s, one sample each) — keep endings declarative.
+
+
+## Caption style A/B note (2026-12-28)
+For short pet clips, a long humanized situation caption ("The way he...") underperformed a plain noun+verb+object caption with a one-line quote across a 3-vs-3 sample (correlation only): the plain form keeps search-friendly keywords. Keep the searchable phrase first; put the joke in on-screen text. Re-test before treating as a rule.

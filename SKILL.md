@@ -264,3 +264,9 @@ Small-account pet breakouts (aggregator weekly pets chart, 2026-12-24, correlati
 
 ## Caption style A/B note (2026-12-28)
 For short pet clips, a long humanized situation caption ("The way he...") underperformed a plain noun+verb+object caption with a one-line quote across a 3-vs-3 sample (correlation only): the plain form keeps search-friendly keywords. Keep the searchable phrase first; put the joke in on-screen text. Re-test before treating as a rule.
+
+## Lock a repeatable recipe, then test shareability (added 2027-01-01)
+- When one visual recipe (consistent lighting/texture + close-up first frame + one clear action) reproduces strong retention three posts in a row, promote it from experiment to default and stop re-testing it; keep swapping only the prop/subject.
+- Retention can be solved while reach and follows are not: once average watch time and completion are high but views stay flat, the next variable is shareability. Benchmark: a small AI-pet account's single-shot "gift/greeting" clip with the same phone-flash look got more shares than likes (people forward greetings).
+- Cadence: for every ~3 posts of the proven recipe, insert one "forwardable emotion" post (a gift, thank-you, greeting) and compare shares per thousand views.
+- Seasonal memes peak ~7–10 days; plan the next calendar hook (e.g. lunar new year) before the current one expires.

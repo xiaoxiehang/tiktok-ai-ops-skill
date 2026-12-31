@@ -28,3 +28,4 @@
 - 2026-12-22: added seasonal-meme recreate-the-joke note and flat-reach diagnosis
 - 2026-12-25: added human-voice caption rule for pet clips and declarative-ending evidence
 - 2026-12-28: added caption-style A/B note (searchable noun-verb caption vs long humanized caption)
+- 2027-01-01: added recipe-lock rule and forwardable-emotion (shares) test cadence

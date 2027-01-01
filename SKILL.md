@@ -270,3 +270,9 @@ For short pet clips, a long humanized situation caption ("The way he...") underp
 - Retention can be solved while reach and follows are not: once average watch time and completion are high but views stay flat, the next variable is shareability. Benchmark: a small AI-pet account's single-shot "gift/greeting" clip with the same phone-flash look got more shares than likes (people forward greetings).
 - Cadence: for every ~3 posts of the proven recipe, insert one "forwardable emotion" post (a gift, thank-you, greeting) and compare shares per thousand views.
 - Seasonal memes peak ~7–10 days; plan the next calendar hook (e.g. lunar new year) before the current one expires.
+
+## "Recognition" shares and searchable-phrase follows (added 2027-01-02)
+- A near-motionless pet close-up (one head turn, one "offended" look) with a self-assured caption spread hugely (about one share per 4–5 likes) because viewers forward it to the owner of a pet that "looks like that". The share trigger is recognition ("that's my cat"), not effort or production.
+- Borrowed audio can't be reused, so copy only the structure: fixed close shot, two tiny movements, one line defending the animal, no extra props.
+- A gift/greeting-style clip did not move shares on a small account; test the recognition angle next, one variable at a time.
+- In a small account's data, the only new follower came from the clip whose traffic was mostly search; lead captions with a concrete noun phrase people actually search.
